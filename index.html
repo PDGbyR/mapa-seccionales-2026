@@ -456,6 +456,7 @@ section.blk{border-top:0}
 .race .more{display:none;align-items:center;gap:10px;margin-top:6px;font-size:12px;color:var(--text-2)}
 .race .more .mini{flex:1;margin:0}
 .pcard:hover .race .more,.pcard:focus-visible .race .more{display:flex}
+@media (hover:none){.race .more{display:flex}}
 #mdlg .met h3{font-family:var(--disp);font-weight:400;font-size:24px;letter-spacing:.03em;margin:22px 0 8px}
 #mdlg .met h3:first-child{margin-top:12px}
 #mdlg .met p,#mdlg .met li,#mdlg .met dd{font-size:14px;color:var(--text-2);line-height:1.55}
@@ -1049,7 +1050,7 @@ function openMet(sec){
     `<div><dt>Prefecturas</dt><dd>corte ${mx(pr)} · ${ok(pr)} de ${pr.length} con 95&nbsp;% o más de actas</dd></div>`+
     `<div><dt>Alcaldías de capitales</dt><dd>corte ${mx(ca)} · ${ok(ca)} de ${ca.length} con 95&nbsp;% o más de actas</dd></div>`+
     `<div><dt>Resto de alcaldías</dt><dd>corte ${mx(ot)} · ${ok(ot)} de ${ot.length} con 95&nbsp;% o más de actas</dd></div>`+
-    `<div><dt>Página actualizada</dt><dd>01/12/2026 01:32 (hora de Ecuador)</dd></div>`;
+    `<div><dt>Página actualizada</dt><dd>01/12/2026 01:44 (hora de Ecuador)</dd></div>`;
   if(!mdlg.open) mdlg.showModal();
   const b=mdlg.querySelector('.dlg-body'); b.scrollTop=0;
   if(sec==='corr'){ const h=[...b.querySelectorAll('h3')].find(x=>/correísmo/.test(x.textContent)); if(h) h.scrollIntoView(); }
